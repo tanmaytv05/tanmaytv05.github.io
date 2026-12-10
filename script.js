@@ -189,12 +189,34 @@ document.addEventListener("DOMContentLoaded", () => {
   const lightboxClose = document.getElementById("lightboxClose");
 
   if (memoriesTrack && memPrev && memNext) {
+    const getStep = () => {
+      const firstCard = memoriesTrack.querySelector(".memory-card");
+      return firstCard ? firstCard.offsetWidth + 18 : 308;
+    };
+
     memPrev.addEventListener("click", () => {
-      memoriesTrack.scrollBy({ left: -320, behavior: "smooth" });
+      memoriesTrack.scrollBy({ left: -getStep(), behavior: "smooth" });
     });
     memNext.addEventListener("click", () => {
-      memoriesTrack.scrollBy({ left: 320, behavior: "smooth" });
+      memoriesTrack.scrollBy({ left: getStep(), behavior: "smooth" });
     });
+
+    // Auto-scroll one card at a time, pause on hover/touch/lightbox
+    let autoPaused = false;
+    memoriesTrack.addEventListener("mouseenter", () => { autoPaused = true; });
+    memoriesTrack.addEventListener("mouseleave", () => { autoPaused = false; });
+    memoriesTrack.addEventListener("touchstart", () => { autoPaused = true; }, { passive: true });
+    memoriesTrack.addEventListener("touchend", () => { autoPaused = false; }, { passive: true });
+
+    setInterval(() => {
+      if (autoPaused || (lightbox && !lightbox.hidden)) return;
+      const atEnd = memoriesTrack.scrollLeft + memoriesTrack.clientWidth >= memoriesTrack.scrollWidth - 8;
+      if (atEnd) {
+        memoriesTrack.scrollTo({ left: 0, behavior: "smooth" });
+      } else {
+        memoriesTrack.scrollBy({ left: getStep(), behavior: "smooth" });
+      }
+    }, 3200);
   }
 
   function closeLightbox() {
