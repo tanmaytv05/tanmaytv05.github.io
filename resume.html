@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume - Tanmay</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: #222;
+      background: #f5f5f5;
+      line-height: 1.48;
+      padding: 24px;
+    }
+
+    .toolbar {
+      max-width: 780px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .toolbar-btn {
+      display: inline-block;
+      padding: 8px 14px;
+      font-size: 13.5px;
+      font-weight: 600;
+      border-radius: 6px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid #d1d5db;
+      background: #fff;
+      color: #111;
+    }
+
+    .toolbar-btn--primary {
+      background: #059669;
+      border-color: #059669;
+      color: #fff;
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 36px 44px;
+      border-radius: 6px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    header {
+      border-bottom: 2px solid #222;
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+    }
+
+    header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .contact {
+      margin-top: 6px;
+      font-size: 13.5px;
+      color: #444;
+    }
+
+    .contact a {
+      color: #222;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    .contact span:not(:last-child)::after {
+      content: "  |  ";
+      color: #999;
+    }
+
+    section {
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 14.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #111;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 4px;
+      margin-bottom: 9px;
+    }
+
+    p, li {
+      font-size: 13.8px;
+      color: #333;
+    }
+
+    ul {
+      padding-left: 18px;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    .item {
+      margin-bottom: 10px;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .item-sub {
+      font-size: 13.3px;
+      color: #555;
+      margin-bottom: 4px;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .toolbar {
+        display: none;
+      }
+      .page {
+        box-shadow: none;
+        padding: 18px 26px;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="toolbar-btn">&larr; Back to Portfolio</a>
+    <button type="button" class="toolbar-btn toolbar-btn--primary" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <div class="page">
+    <header>
+      <h1>Tanmay</h1>
+      <div class="contact">
+        <span>Shivamogga, Karnataka</span>
+        <span><a href="mailto:4pm24cs160@pestrust.edu.in">4pm24cs160@pestrust.edu.in</a></span>
+        <span><a href="https://github.com/tanmaytv05" target="_blank" rel="noopener noreferrer">github.com/tanmaytv05</a></span>
+        <span><a href="https://www.linkedin.com/in/tanmaytv/" target="_blank" rel="noopener noreferrer">linkedin.com/in/tanmaytv</a></span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Career Objective</h2>
+      <p>
+        5th-semester Computer Science &amp; Engineering student seeking an entry-level internship
+        or software development opportunity to apply foundational programming skills in C, Java,
+        Python, and web technologies while building practical software solutions.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>B.E. in Computer Science &amp; Engineering</span>
+          <span>2024 – Present (5th Sem)</span>
+        </div>
+        <div class="item-sub">PES Institute of Technology and Management (PESITM), Shivamogga</div>
+        <p>Relevant Coursework: Data Structures &amp; Algorithms, DBMS, Operating Systems, Computer Networks, Web Technologies.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <ul>
+        <li><strong>C (Basic):</strong> Variables, loops, functions, arrays, strings, and pointers.</li>
+        <li><strong>Java (Basic):</strong> Core syntax, control statements, basic OOP (classes, objects, inheritance), and arrays.</li>
+        <li><strong>Python (Basic):</strong> Variables, lists, dictionaries, loops, functions, and basic file handling.</li>
+        <li><strong>Web &amp; Databases (Basic):</strong> HTML5, CSS3, JavaScript, React, Node.js, SQL.</li>
+        <li><strong>Tools:</strong> Git, GitHub, VS Code.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Personal Projects</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>HostelHub — Smart Hostel Management</span>
+          <span>React, Node.js, JavaScript</span>
+        </div>
+        <ul>
+          <li>Built a web app to digitize hostel room allocation, fee tracking, gate logs, and student grievances.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>ServiceBridge — Local Service Platform</span>
+          <span>JavaScript, Node.js</span>
+        </div>
+        <ul>
+          <li>Created a marketplace connecting customers with local service professionals via job requests and quotations.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>AgriConnect AI (Hackathon Project)</span>
+          <span>JavaScript, Voice UI</span>
+        </div>
+        <ul>
+          <li>Prototyped an agricultural trading and bidding platform with MSP vs mandi rate comparison and voice assistance.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Languages Known</h2>
+      <p>English, Kannada, Hindi</p>
+    </section>
+
+    <section>
+      <h2>Hobbies &amp; Interests</h2>
+      <ul>
+        <li>Building small web tools and exploring AI-assisted coding</li>
+        <li>Participating in hackathons and learning new technologies</li>
+        <li>Music and gaming</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
