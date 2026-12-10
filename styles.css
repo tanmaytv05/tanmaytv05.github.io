@@ -120,11 +120,11 @@ img {
 }
 
 .section {
-  padding: 88px 0;
+  padding: 40px 0;
 }
 
 .section-head {
-  margin-bottom: 36px;
+  margin-bottom: 24px;
 }
 
 .section-head--row {
@@ -343,7 +343,8 @@ html[data-theme="light"] .icon-sun { display: none; }
    Hero Section
    ========================================================= */
 .hero {
-  padding-top: 64px;
+  padding-top: 32px;
+  padding-bottom: 32px;
 }
 
 .hero-grid {
@@ -1241,7 +1242,7 @@ html[data-theme="light"] .icon-sun { display: none; }
 
 @media (max-width: 720px) {
   .section {
-    padding: 64px 0;
+    padding: 32px 0;
   }
 
   .menu-toggle {
