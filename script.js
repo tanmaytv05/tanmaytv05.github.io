@@ -38,8 +38,6 @@ const PROJECTS = {
 };
 
 document.addEventListener("DOMContentLoaded", () => {
-  const html = document.documentElement;
-  const themeToggle = document.getElementById("themeToggle");
   const menuToggle = document.getElementById("menuToggle");
   const navLinks = document.getElementById("navLinks");
   const yearEl = document.getElementById("year");
@@ -57,22 +55,6 @@ document.addEventListener("DOMContentLoaded", () => {
     toastEl.classList.add("show");
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2400);
-  }
-
-  // Theme persistence
-  const savedTheme = localStorage.getItem("portfolio-theme");
-  if (savedTheme === "light" || savedTheme === "dark") {
-    html.setAttribute("data-theme", savedTheme);
-  }
-
-  if (themeToggle) {
-    themeToggle.addEventListener("click", () => {
-      const current = html.getAttribute("data-theme") === "light" ? "light" : "dark";
-      const next = current === "dark" ? "light" : "dark";
-      html.setAttribute("data-theme", next);
-      localStorage.setItem("portfolio-theme", next);
-      showToast(`Switched to ${next} theme`);
-    });
   }
 
   // Mobile navigation drawer
