@@ -682,6 +682,38 @@ html[data-theme="light"] .icon-sun { display: none; }
   color: var(--text);
 }
 
+.about-portrait-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.about-portrait,
+.about-portrait-fallback {
+  width: 76px;
+  height: 76px;
+  border-radius: 18px;
+  object-fit: cover;
+  border: 2px solid var(--accent);
+  box-shadow: 0 8px 20px -8px rgba(5, 150, 105, 0.45);
+  flex-shrink: 0;
+}
+
+.about-name {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.about-meta {
+  font-size: 0.86rem;
+  color: var(--accent);
+  font-weight: 500;
+}
+
 .about-pills {
   display: flex;
   flex-wrap: wrap;
