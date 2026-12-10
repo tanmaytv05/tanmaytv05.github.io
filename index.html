@@ -12,7 +12,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=7" />
+  <link rel="stylesheet" href="styles.css?v=8" />
 </head>
 
 <body>
@@ -107,48 +107,38 @@
           </div>
         </div>
 
-        <!-- Profile Terminal Card -->
-        <aside class="hero-card reveal" aria-label="Developer Summary Card">
-          <div class="card-header">
-            <div class="window-dots" aria-hidden="true">
-              <span></span><span></span><span></span>
-            </div>
-            <span class="card-filename">student.profile.json</span>
-          </div>
-
+        <!-- Student Profile Card -->
+        <aside class="hero-card glass-card spotlight-card reveal" aria-label="Student Profile Summary">
           <div class="profile-top">
             <img src="https://avatars.githubusercontent.com/u/245315711?v=4" alt="Tanmay GitHub Avatar" class="avatar"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
             <div class="avatar-fallback" aria-hidden="true">TV</div>
             <div class="profile-meta">
               <div class="profile-name-row">
-                <h2 class="profile-name">TANMAY</h2>
+                <h2 class="profile-name">Tanmay</h2>
                 <span class="badge-live">Open to Internships</span>
               </div>
-              <p class="profile-role">B.E. CSE (5th Semester)</p>
+              <p class="profile-role">B.E. CSE &middot; 5th Semester</p>
               <p class="profile-loc">Shivamogga, Karnataka</p>
             </div>
           </div>
 
-          <pre class="code-block"><code>{
-  <span class="code-key">"college"</span>: <span class="code-str">"PESITM, Shivamogga"</span>,
-  <span class="code-key">"email"</span>: <span class="code-str">"4pm24cs160@pestrust.edu.in"</span>,
-  <span class="code-key">"focus"</span>: [
-    <span class="code-str">"Full-Stack Web Dev"</span>,
-    <span class="code-str">"Vibe Coding &amp; AI Workflows"</span>,
-    <span class="code-str">"Data Structures &amp; Algorithms"</span>
-  ]
-}</code></pre>
-
-          <div class="lang-bar-wrap" aria-label="Primary Languages">
-            <div class="lang-bar-label">
-              <span>Primary Stack</span>
-              <span class="lang-legend">JavaScript &middot; React &middot; Node.js &middot; C</span>
+          <div class="profile-info-list">
+            <div class="profile-info-row">
+              <span class="info-label">College</span>
+              <span class="info-val">PESITM, Shivamogga</span>
             </div>
-            <div class="lang-bar">
-              <span class="lang-seg lang-seg--js" style="width: 62%" title="JavaScript"></span>
-              <span class="lang-seg lang-seg--c" style="width: 22%" title="C"></span>
-              <span class="lang-seg lang-seg--css" style="width: 16%" title="HTML/CSS"></span>
+            <div class="profile-info-row">
+              <span class="info-label">Building with</span>
+              <span class="info-val">Vibe Coding &amp; AI Tools</span>
+            </div>
+            <div class="profile-info-row">
+              <span class="info-label">Learning</span>
+              <span class="info-val">Web Dev, Java, C &amp; DSA</span>
+            </div>
+            <div class="profile-info-row">
+              <span class="info-label">Email</span>
+              <a href="mailto:4pm24cs160@pestrust.edu.in" class="info-val info-link">4pm24cs160@pestrust.edu.in</a>
             </div>
           </div>
 
