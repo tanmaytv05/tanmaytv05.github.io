@@ -993,6 +993,115 @@ html[data-theme="light"] .icon-sun { display: none; }
 }
 
 /* =========================================================
+   College Memories (Horizontal Scroll Gallery & Lightbox)
+   ========================================================= */
+.memories-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.memories-track {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding-bottom: 14px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent) transparent;
+}
+
+.memories-track::-webkit-scrollbar {
+  height: 7px;
+}
+
+.memories-track::-webkit-scrollbar-track {
+  background: rgba(16, 185, 129, 0.08);
+  border-radius: 999px;
+}
+
+.memories-track::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 999px;
+}
+
+.memory-card {
+  flex: 0 0 290px;
+  scroll-snap-align: start;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.memory-card:hover {
+  transform: translateY(-3px);
+}
+
+.memory-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border);
+  transition: transform 0.3s ease;
+}
+
+.memory-card:hover img {
+  transform: scale(1.03);
+}
+
+.memory-card figcaption {
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.memory-card figcaption strong {
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  color: var(--text);
+}
+
+.memory-card figcaption span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.lightbox-panel {
+  position: relative;
+  width: min(860px, 94vw);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  animation: modalIn 0.2s ease;
+}
+
+.lightbox-panel img {
+  max-height: 75vh;
+  width: auto;
+  max-width: 100%;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: var(--bg-elevated);
+}
+
+.lightbox-caption {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text);
+  text-align: center;
+}
+
+/* =========================================================
    Contact Section
    ========================================================= */
 .contact-grid {

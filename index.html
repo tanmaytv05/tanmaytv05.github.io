@@ -12,7 +12,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 
 <body>
@@ -31,6 +31,7 @@
         <a href="#skills" data-nav="skills">Skills</a>
         <a href="#projects" data-nav="projects">Projects</a>
         <a href="#education" data-nav="education">Education</a>
+        <a href="#memories" data-nav="memories">Memories</a>
         <a href="resume.html">Resume</a>
         <a href="#contact" data-nav="contact">Contact</a>
       </nav>
@@ -462,11 +463,101 @@
       </div>
     </section>
 
+    <!-- College Memories Section -->
+    <section class="section" id="memories">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <span class="section-tag">05 // Campus Life</span>
+            <h2 class="section-title">College Memories &amp; Hackathons</h2>
+          </div>
+          <div class="memories-controls" aria-label="Scroll memories">
+            <button class="icon-btn" id="memPrev" type="button" aria-label="Scroll left">&larr;</button>
+            <button class="icon-btn" id="memNext" type="button" aria-label="Scroll right">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="memories-track reveal" id="memoriesTrack">
+          <figure class="glass-card memory-card">
+            <img src="memories/avishkaar-certificate.jpg" alt="Avishkaar 2026 24-Hour Hackathon Certificate" loading="lazy" />
+            <figcaption>
+              <strong>AVISHKAAR 2026 Certificate</strong>
+              <span>24 hrs Hackathon &middot; JNNCE Shivamogga</span>
+            </figcaption>
+          </figure>
+
+          <figure class="glass-card memory-card">
+            <img src="memories/avishkaar-hackathon-work.jpg" alt="Team building during Avishkaar Hackathon" loading="lazy" />
+            <figcaption>
+              <strong>Avishkaar Hackathon</strong>
+              <span>Building &amp; brainstorming with the team</span>
+            </figcaption>
+          </figure>
+
+          <figure class="glass-card memory-card">
+            <img src="memories/avishkaar-team-campus.jpg" alt="Avishkaar team selfie on campus" loading="lazy" />
+            <figcaption>
+              <strong>Campus Group Selfie</strong>
+              <span>Avishkaar Tech Fest 2026</span>
+            </figcaption>
+          </figure>
+
+          <figure class="glass-card memory-card">
+            <img src="memories/hostelhub-poster.jpg" alt="HostelHub DBMS Mini Project Poster" loading="lazy" />
+            <figcaption>
+              <strong>HostelHub Project Poster</strong>
+              <span>DBMS Mini Project &middot; PESITM</span>
+            </figcaption>
+          </figure>
+
+          <figure class="glass-card memory-card">
+            <img src="memories/hostelhub-team.jpg" alt="HostelHub team at PESITM lab" loading="lazy" />
+            <figcaption>
+              <strong>HostelHub Team</strong>
+              <span>PESITM CSE Department Lab</span>
+            </figcaption>
+          </figure>
+
+          <figure class="glass-card memory-card">
+            <img src="memories/hostelhub-demo.jpg" alt="Presenting HostelHub to faculty guide" loading="lazy" />
+            <figcaption>
+              <strong>Live Project Demo</strong>
+              <span>Presenting HostelHub to faculty guide</span>
+            </figcaption>
+          </figure>
+
+          <figure class="glass-card memory-card">
+            <img src="memories/hostelhub-faculty-review.jpg" alt="Faculty review of HostelHub DBMS project" loading="lazy" />
+            <figcaption>
+              <strong>Faculty Evaluation</strong>
+              <span>DBMS Mini Project Review &middot; May 2026</span>
+            </figcaption>
+          </figure>
+
+          <figure class="glass-card memory-card">
+            <img src="memories/codebegin-certificate.jpg" alt="CODEBEGIN 2026 Hackathon Certificate" loading="lazy" />
+            <figcaption>
+              <strong>CODEBEGIN 2026 Certificate</strong>
+              <span>PESITM &times; GeeksforGeeks &middot; Apr 2026</span>
+            </figcaption>
+          </figure>
+
+          <figure class="glass-card memory-card">
+            <img src="memories/campus-friends-auditorium.jpg" alt="Friends selfie in college auditorium" loading="lazy" />
+            <figcaption>
+              <strong>Auditorium Moments</strong>
+              <span>Hackathon &amp; campus memories</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <!-- Contact Section -->
     <section class="section" id="contact">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-tag">05 // Connect</span>
+          <span class="section-tag">06 // Connect</span>
           <h2 class="section-title">Let&apos;s build something together</h2>
         </div>
 
@@ -566,13 +657,26 @@
     </div>
   </div>
 
+  <!-- Photo Lightbox Modal -->
+  <div class="modal-backdrop" id="photoLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+    <div class="lightbox-panel glass-card">
+      <button class="icon-btn lightbox-close" id="lightboxClose" type="button" aria-label="Close photo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+      <img src="" alt="" id="lightboxImg" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
   <!-- Back to Top & Toast -->
   <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">
     &uarr;
   </button>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js?v=6"></script>
+  <script src="script.js?v=11"></script>
 </body>
 
 </html>

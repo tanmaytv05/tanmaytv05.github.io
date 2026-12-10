@@ -179,9 +179,54 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // College Memories horizontal scroll + lightbox
+  const memoriesTrack = document.getElementById("memoriesTrack");
+  const memPrev = document.getElementById("memPrev");
+  const memNext = document.getElementById("memNext");
+  const lightbox = document.getElementById("photoLightbox");
+  const lightboxImg = document.getElementById("lightboxImg");
+  const lightboxCaption = document.getElementById("lightboxCaption");
+  const lightboxClose = document.getElementById("lightboxClose");
+
+  if (memoriesTrack && memPrev && memNext) {
+    memPrev.addEventListener("click", () => {
+      memoriesTrack.scrollBy({ left: -320, behavior: "smooth" });
+    });
+    memNext.addEventListener("click", () => {
+      memoriesTrack.scrollBy({ left: 320, behavior: "smooth" });
+    });
+  }
+
+  function closeLightbox() {
+    if (lightbox) lightbox.hidden = true;
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll(".memory-card").forEach((card) => {
+    card.addEventListener("click", () => {
+      const img = card.querySelector("img");
+      const title = card.querySelector("figcaption strong")?.textContent || "";
+      const sub = card.querySelector("figcaption span")?.textContent || "";
+      if (!img || !lightbox || !lightboxImg) return;
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      if (lightboxCaption) lightboxCaption.textContent = sub ? `${title} — ${sub}` : title;
+      lightbox.hidden = false;
+      document.body.style.overflow = "hidden";
+    });
+  });
+
+  if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
+  if (lightbox) {
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+  }
+
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       closeModal();
+      closeLightbox();
       if (navLinks && menuToggle) {
         navLinks.classList.remove("open");
         menuToggle.setAttribute("aria-expanded", "false");
