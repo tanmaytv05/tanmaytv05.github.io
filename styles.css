@@ -555,45 +555,79 @@ html[data-theme="light"] .icon-sun { display: none; }
   color: var(--text-muted);
 }
 
-.profile-info-list {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  padding: 4px 20px 18px;
-}
-
-.profile-info-row {
+.edu-card-head {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 9px 13px;
-  border-radius: 10px;
-  background: rgba(16, 185, 129, 0.06);
-  border: 1px solid var(--border);
-  font-size: 0.85rem;
+  padding: 20px 20px 14px;
+  border-bottom: 1px solid var(--border);
 }
 
-.info-label {
+.edu-card-kicker {
+  display: block;
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.72rem;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.edu-card-title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.edu-mini-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 20px 18px;
+}
+
+.edu-mini-item {
+  padding: 11px 14px;
+  border-radius: 12px;
+  background: rgba(16, 185, 129, 0.06);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+}
+
+.edu-mini-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 3px;
+}
+
+.edu-mini-top strong {
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.edu-mini-date {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
   color: var(--text-muted);
   flex-shrink: 0;
 }
 
-.info-val {
+.edu-mini-badge {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
   font-weight: 600;
-  color: var(--text);
-  text-align: right;
-  word-break: break-word;
-}
-
-.info-link {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
   color: var(--accent);
+  flex-shrink: 0;
 }
 
-.info-link:hover {
-  text-decoration: underline;
+.edu-mini-item p {
+  font-size: 0.82rem;
+  color: var(--text-muted);
 }
 
 .card-stats {
@@ -891,8 +925,14 @@ html[data-theme="light"] .icon-sun { display: none; }
 /* =========================================================
    Education Section
    ========================================================= */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
 .timeline-card {
-  padding: 28px;
+  padding: 24px 28px;
   border-left: 3px solid var(--accent);
 }
 
