@@ -72,45 +72,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Typed role animation
-  const typedEl = document.getElementById("typedText");
-  if (typedEl) {
-    const phrases = [
-      "Full-Stack Web Apps",
-      "AI-Powered Platforms",
-      "Scalable Backend APIs",
-      "Hackathon Prototypes"
-    ];
-    let pIdx = 0;
-    let cIdx = phrases[0].length;
-    let deleting = true;
-
-    const tick = () => {
-      const phrase = phrases[pIdx];
-      if (deleting) {
-        cIdx--;
-        typedEl.textContent = phrase.slice(0, cIdx);
-        if (cIdx === 0) {
-          deleting = false;
-          pIdx = (pIdx + 1) % phrases.length;
-          setTimeout(tick, 320);
-          return;
-        }
-        setTimeout(tick, 42);
-      } else {
-        cIdx++;
-        typedEl.textContent = phrase.slice(0, cIdx);
-        if (cIdx === phrase.length) {
-          deleting = true;
-          setTimeout(tick, 1800);
-          return;
-        }
-        setTimeout(tick, 75);
-      }
-    };
-    setTimeout(tick, 1800);
-  }
-
   // Cursor spotlight on cards
   document.querySelectorAll(".spotlight-card").forEach((card) => {
     card.addEventListener("mousemove", (e) => {
